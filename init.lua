@@ -1,11 +1,11 @@
 vim.loader.enable()
 
-Craftdog = require("craftzdog.utils")
+Joardar = require("joardar.utils")
 
-require("craftzdog.config.options")
-require("craftzdog.config.keymaps")
-require("craftzdog.config.autocmds")
-require("craftzdog.config.commands")
-require("craftzdog.config.workarounds")
+require("joardar.config.options")
+require("joardar.config.keymaps")
+require("joardar.config.autocmds")
+require("joardar.config.commands")
+require("joardar.config.workarounds")
 
-require("craftzdog.plugins")
+require("joardar.plugins")

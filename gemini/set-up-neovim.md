@@ -39,10 +39,10 @@
 
 - `~/.config/nvim`: the config root folder
     - `init.lua`: enables `vim.loader` for faster startup, then requires these files directly, in order:
-        1. `.craftzdog.utils`, assigned to the global `Craftdog`
-        2. `.craftzdog.config.options`, `.keymaps`, `.autocmds`, `.commands`, `.workarounds`
-        3. `.craftzdog.plugins`
-    - `lua/craftzdog/`: my config lives here
+        1. `.joardar.utils`, assigned to the global `Joardar`
+        2. `.joardar.config.options`, `.keymaps`, `.autocmds`, `.commands`, `.workarounds`
+        3. `.joardar.plugins`
+    - `lua/joardar/`: my config lives here
         - `utils`: shared helpers
             - `init.lua`: returns a table or helper modules, empty for now. Later steps add modules like `utils/editor.lua`, exposed as `editor`
         - `config/`: plain Neovim settings, one file per name above
@@ -61,4 +61,16 @@
     - `-` counts as part of a word, so `foo-bar` is one word
         - Fits CSS classes and kebab-case names.
 
+### 1.3 Look of the buffer
 
+- **Hybrid** line number: `number` + `relativenumber` **on**, so the cursor line shows its real number.
+- `cursorline` **on**. No wrap, `scrolloff` **10**, `sidescrolloff` **0**.
+- `signcolumn` **always on**.
+    - Text doesn't jump when git or diagnostic marks appear.
+    - `cmdheight` **0** and one global statusline (`laststatus` **3**).
+        - Maximizes vertical space.
+    - **Rounded** borders on every float (`winborder`).
+    - Popup menu: at most **10** rows, slightly see-through (`pumheight` **10**, `pumblend` **10**).
+    - Matching brackets flash briefly (`showmatch` **on**, `matchtime` **2**).
+    - `title` **on**, so the terminal tab shows the file name.
+    - Diagonal `/` fill in empty diff areas. 
