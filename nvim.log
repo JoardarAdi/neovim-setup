@@ -5,3 +5,7 @@ ERR 2026-12-20T23:33:13.445 ?.39       vim_mktempdir:3361: tempdir root has inva
 ERR 2026-12-20T23:44:29.016 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar
 ERR 2026-12-20T23:52:21.740 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar
 ERR 2026-12-26T18:39:16.427 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar
+ERR 2026-12-26T19:36:13.965 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar
+ERR 2026-12-26T19:40:11.255 ?.39       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar
+ERR 2026-12-26T20:14:35.965 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar
+ERR 2026-12-26T20:21:16.087 ?.40       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.joardar

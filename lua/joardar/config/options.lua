@@ -39,6 +39,7 @@ vim.opt.wildignore:append({ "*/node_modules/*", "*.o", "*.obj", "*.pyc", "*.clas
 
 vim.opt.swapfile = false
 vim.opt.writebackup = false
+vim.opt.autoread = true
 vim.opt.undofile = true
 vim.opt.undodir = vim.fn.expand("~/.cache/nvim/undodir")
 
