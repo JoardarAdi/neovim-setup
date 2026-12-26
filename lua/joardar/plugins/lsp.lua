@@ -1,4 +1,21 @@
+require("lazydev").setup({
+	library = {
+		{ path = "${3rd}/luv/library", words = { "vim%.uv" } },
+		{ path = "snacks.nvim", words = { "Snacks" } },
+	},
+})
+
 require("mason").setup({})
+require("mason-lspconfig").setup({
+	ensure_installed = {
+		"lua_ls",
+		"ts_ls",
+		"tailwindcss",
+		"jsonls",
+		"yamlls",
+	},
+	automatic_enable = false,
+})
 
 vim.lsp.config("lua_ls", {
 	settings = {
@@ -53,4 +70,17 @@ require("conform").setup({
 		timeout_ms = 500,
 		lsp_format = "fallback",
 	},
+})
+
+local lint = require("lint")
+lint.linters_by_ft = {}
+
+vim.api.nvim_create_autocmd({ "BufEnter", "BufWritePost", "InsertLeave" }, {
+	group = vim.api.nvim_create_augroup("joardar_lint", { clear = true }),
+	callback = function()
+		if vim.bo.modifiable then
+			lint.try_lint()
+		end
+	end,
+	desc = "Run nvim-lint",
 })

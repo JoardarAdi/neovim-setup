@@ -55,3 +55,25 @@ require("snacks").setup({
 	lazygit = { enabled = true },
 	words = { enabled = true },
 })
+
+require("which-key").setup({
+	preset = "helix",
+	spec = {
+		{ "<leader>a", group = "AI (Antigravity)" },
+		{ "<leader>b", group = "Buffer" },
+		{ "<leader>c", group = "Code" },
+		{ "<leader>f", group = "Find" },
+		{ "<leader>g", group = "Git" },
+		{ "<leader>gh", group = "Git Hunk" },
+		{ "<leader>h", group = "Harpoon" },
+		{ "<leader>q", group = "Session" },
+		{ "<leader>s", group = "Search / Symbols" },
+		{ "<leader>w", group = "Window" },
+		{ "<leader>x", group = "Diagnostics (Trouble)" },
+		{ "<leader>y", group = "Yank Path" },
+		{ "<leader><tab>", group = "Tabs" },
+	},
+})
+
+require("trouble").setup({})
+require("todo-comments").setup({})
