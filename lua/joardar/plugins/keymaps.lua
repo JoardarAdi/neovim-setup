@@ -60,8 +60,15 @@ map("n", "<leader>cf", function()
 end, { desc = "Format buffer" })
 
 -- Tabs (Bufferline)
+map("n", "<leader><tab><tab>", "<Cmd>tabnew<CR>", { desc = "New tab" })
 map("n", "<leader><tab>n", "<Cmd>tabnew<CR>", { desc = "New tab" })
 map("n", "<leader><tab>c", "<Cmd>tabclose<CR>", { desc = "Close tab" })
+map("n", "<leader><tab>d", "<Cmd>tabclose<CR>", { desc = "Close tab" })
+map("n", "<leader><tab>o", "<Cmd>tabonly<CR>", { desc = "Close other tabs" })
+map("n", "<leader><tab>]", "<Cmd>tabnext<CR>", { desc = "Next tab" })
+map("n", "<leader><tab>[", "<Cmd>tabprevious<CR>", { desc = "Previous tab" })
+map("n", "<leader><tab>f", "<Cmd>tabfirst<CR>", { desc = "First tab" })
+map("n", "<leader><tab>l", "<Cmd>tablast<CR>", { desc = "Last tab" })
 map("n", "<Tab>", "<Cmd>BufferLineCycleNext<CR>", { desc = "Next tab" })
 map("n", "<S-Tab>", "<Cmd>BufferLineCyclePrev<CR>", { desc = "Previous tab" })
 
@@ -112,11 +119,20 @@ map("n", "<leader>qd", function()
 	require("persistence").stop()
 end, { desc = "Don't save current session" })
 
+-- Markdown
+map("n", "<leader>mp", "<Cmd>RenderMarkdown toggle<CR>", { desc = "Toggle Markdown rendering" })
+
+-- Tmux navigation (replaces plugin defaults so <C-\> stays free for Antigravity)
+map("n", "<C-h>", "<Cmd>TmuxNavigateLeft<CR>", { desc = "Navigate left (Tmux/Vim)" })
+map("n", "<C-j>", "<Cmd>TmuxNavigateDown<CR>", { desc = "Navigate down (Tmux/Vim)" })
+map("n", "<C-k>", "<Cmd>TmuxNavigateUp<CR>", { desc = "Navigate up (Tmux/Vim)" })
+map("n", "<C-l>", "<Cmd>TmuxNavigateRight<CR>", { desc = "Navigate right (Tmux/Vim)" })
+
 -- AI (Antigravity sidebar)
 map("n", "<leader>agy", function()
 	require("joardar.plugins.ai").toggle_agy()
 end, { desc = "Toggle Antigravity" })
-map("n", "<C-q>", function()
+map("n", "<C-\\>", function()
 	require("joardar.plugins.ai").toggle_agy()
 end, { desc = "Toggle Antigravity" })
 

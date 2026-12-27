@@ -49,7 +49,15 @@ require("incline").setup({
 })
 
 require("snacks").setup({
-	picker = { enabled = true },
+	picker = {
+		enabled = true,
+		sources = {
+			explorer = {
+				hidden = true,
+				ignored = true,
+			},
+		},
+	},
 	explorer = { enabled = true },
 	indent = { enabled = true },
 	lazygit = { enabled = true },

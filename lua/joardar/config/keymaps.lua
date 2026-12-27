@@ -1,5 +1,8 @@
 local map = vim.keymap.set
 
+-- Exit insert mode
+map("i", "jk", "<Esc>", { desc = "Exit insert mode" })
+
 -- Clear search highlight
 map("n", "<Esc>", "<Cmd>nohlsearch<CR>", { desc = "Clear search highlight" })
 

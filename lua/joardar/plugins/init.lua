@@ -1,3 +1,5 @@
+vim.g.tmux_navigator_no_mappings = 1
+
 vim.pack.add({
 	-- UI
 	"https://github.com/craftzdog/solarized-osaka.nvim",
@@ -20,6 +22,7 @@ vim.pack.add({
 	"https://github.com/folke/ts-comments.nvim",
 	"https://github.com/MagicDuck/grug-far.nvim",
 	"https://github.com/folke/persistence.nvim",
+	"https://github.com/MeanderingProgrammer/render-markdown.nvim",
 	{ src = "https://github.com/ThePrimeagen/harpoon", version = "harpoon2" },
 	{ src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "main" },
 

@@ -5,13 +5,14 @@ function M.winbar()
 		return "%#Comment# Antigravity %*"
 	end
 	if vim.fn.mode() == "t" then
-		return "%#DiagnosticWarn# Antigravity [INSERT] (Ctrl-x: Normal | Ctrl-q: Hide) %*"
+		return "%#DiagnosticWarn# Antigravity [INSERT] (jk / Ctrl-x: Normal | Ctrl-\\: Hide) %*"
 	end
 	return "%#DiagnosticInfo# Antigravity [NORMAL] (i: Insert | q: Hide) %*"
 end
 
 function M.toggle_agy()
 	Snacks.terminal.toggle("agy", {
+		auto_insert = false,
 		win = {
 			position = "right",
 			width = 0.4,
@@ -19,6 +20,12 @@ function M.toggle_agy()
 				winbar = "%{%v:lua.require('joardar.plugins.ai').winbar()%}",
 			},
 			keys = {
+				term_normal_jk = {
+					"jk",
+					"<C-\\><C-n>",
+					mode = "t",
+					desc = "Switch to Normal mode",
+				},
 				term_normal_cx = {
 					"<C-x>",
 					"<C-\\><C-n>",
@@ -26,7 +33,7 @@ function M.toggle_agy()
 					desc = "Switch to Normal mode",
 				},
 				term_hide = {
-					"<C-q>",
+					"<C-\\>",
 					function(self)
 						self:hide()
 					end,

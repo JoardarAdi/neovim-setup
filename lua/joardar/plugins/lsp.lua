@@ -36,6 +36,7 @@ vim.lsp.enable({
 	"tailwindcss",
 	"jsonls",
 	"yamlls",
+	"marksman",
 })
 
 vim.diagnostic.config({

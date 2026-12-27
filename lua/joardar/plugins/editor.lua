@@ -12,6 +12,11 @@ require("nvim-ts-autotag").setup({})
 require("ts-comments").setup({})
 require("grug-far").setup({})
 require("persistence").setup({})
+require("render-markdown").setup({
+	completions = {
+		blink = { enabled = true },
+	},
+})
 require("harpoon"):setup({
 	settings = {
 		save_on_toggle = true,
